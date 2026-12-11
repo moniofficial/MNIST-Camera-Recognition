@@ -30,7 +30,6 @@ MLP: 784 wejścia, 128 neuronów ReLU, 10 wyjść; 101 770 parametrów float32. 
 |---|---|
 | `demo_live.py` | Finalne demo bez CSV |
 | `demo_auto_wynik.py` | Demo z dużym wynikiem i logowaniem |
-| `demo_auto.py` | Wcześniejsze demo automatyczne z logowaniem |
 | `demo_advanced.py` | Testy zdjęć/kamery z ręcznym etykietowaniem |
 | `demo.py` | Bazowy preprocessing zgodny z wersją C++ |
 | `train.py` | Trening MLP na MNIST |
