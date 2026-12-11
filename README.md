@@ -1,4 +1,4 @@
-# Cyfry z kamery – projekt ESL
+# Cyfry z kamery
 
 ## Uruchomienie na komputerze
 Python 3.10/3.11: `pip install tensorflow numpy opencv-python`.
